@@ -4215,6 +4215,67 @@
       "fetchedAt": "2026-08-23"
     }
   },
+  "blind-descent": {
+    "slug": "blind-descent",
+    "name": "Blind Descent",
+    "steam": {
+      "appId": 1209970,
+      "steamName": "Blind Descent",
+      "confidence": "exact",
+      "developers": [
+        "Pokuch"
+      ],
+      "publishers": [
+        "META Publishing"
+      ],
+      "releaseRaw": "2 Dec, 2026",
+      "releaseDate": "2026-12-02",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "14,99€",
+        "cents": 1499,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        1,
+        25,
+        4,
+        23,
+        3,
+        28,
+        70
+      ],
+      "featureIds": [
+        2,
+        1,
+        9,
+        38,
+        27,
+        22,
+        68,
+        80,
+        74,
+        55,
+        57,
+        79,
+        69,
+        65,
+        18,
+        23,
+        62
+      ],
+      "earlyAccess": true,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-02"
+    }
+  },
   "bloodletter": {
     "slug": "bloodletter",
     "name": "BLOODLETTER",
@@ -6440,6 +6501,48 @@
       "fetchedAt": "2026-08-27"
     }
   },
+  "colonials": {
+    "slug": "colonials",
+    "name": "Colonials",
+    "steam": {
+      "appId": 5501070,
+      "steamName": "Colonials",
+      "confidence": "exact",
+      "developers": [
+        "Root Gang"
+      ],
+      "publishers": [
+        "Root Gang"
+      ],
+      "releaseRaw": "2 Dec, 2026",
+      "releaseDate": "2026-12-02",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "9,69€",
+        "cents": 969,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "genreIds": [
+        1,
+        4,
+        2
+      ],
+      "featureIds": [
+        2,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-02"
+    }
+  },
   "combolands": {
     "slug": "combolands",
     "name": "Combolands",
@@ -7371,6 +7474,55 @@
         }
       },
       "fetchedAt": "2026-08-23"
+    }
+  },
+  "daimyo-reign": {
+    "slug": "daimyo-reign",
+    "name": "Daimyo Reign",
+    "steam": {
+      "appId": 3034170,
+      "steamName": "Daimyo Reign",
+      "confidence": "exact",
+      "developers": [
+        "koichark"
+      ],
+      "publishers": [
+        "koichark"
+      ],
+      "releaseRaw": "2 Dec, 2026",
+      "releaseDate": "2026-12-02",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "11,49€",
+        "cents": 1149,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        23,
+        28,
+        2
+      ],
+      "featureIds": [
+        2,
+        22,
+        68,
+        80,
+        74,
+        69,
+        23,
+        15,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-02"
     }
   },
   "dawn-of-war-4": {
@@ -11233,6 +11385,56 @@
         }
       },
       "fetchedAt": "2026-08-23"
+    }
+  },
+  "exosector": {
+    "slug": "exosector",
+    "name": "EXOSECTOR",
+    "steam": {
+      "appId": 5478710,
+      "steamName": "EXOSECTOR",
+      "confidence": "exact",
+      "developers": [
+        "EXOSECTOR"
+      ],
+      "publishers": [
+        "EXOSECTOR"
+      ],
+      "releaseRaw": "2 Dec, 2026",
+      "releaseDate": "2026-12-02",
+      "comingSoon": false,
+      "price": {
+        "isFree": true
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        1,
+        29,
+        28,
+        2,
+        37,
+        70
+      ],
+      "featureIds": [
+        1,
+        20,
+        49,
+        36,
+        27,
+        35,
+        66,
+        68,
+        70,
+        62
+      ],
+      "earlyAccess": true,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-02"
     }
   },
   "expeditions-samurai": {
@@ -20650,6 +20852,57 @@
       "fetchedAt": "2026-08-23"
     }
   },
+  "mini-monuments": {
+    "slug": "mini-monuments",
+    "name": "Mini Monuments",
+    "steam": {
+      "appId": 4868390,
+      "steamName": "Mini Monuments",
+      "confidence": "exact",
+      "developers": [
+        "Awe & Wonder Interactive"
+      ],
+      "publishers": [
+        "Awe & Wonder Interactive"
+      ],
+      "releaseRaw": "2 Dec, 2026",
+      "releaseDate": "2026-12-02",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "9,69€",
+        "cents": 969,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        4,
+        23
+      ],
+      "featureIds": [
+        2,
+        67,
+        66,
+        82,
+        68,
+        76,
+        80,
+        74,
+        79,
+        69,
+        23,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-02"
+    }
+  },
   "ministry-of-truth-false-memory": {
     "slug": "ministry-of-truth-false-memory",
     "name": "Ministry of Truth: False Memory",
@@ -28386,6 +28639,68 @@
       "metacritic": null,
       "reviews": null,
       "fetchedAt": "2026-11-13"
+    }
+  },
+  "ski-lines-plan-des-pistes": {
+    "slug": "ski-lines-plan-des-pistes",
+    "name": "Ski Lines : Plan des pistes",
+    "steam": {
+      "appId": 4854120,
+      "steamName": "Ski Lines: Trail Map",
+      "confidence": "manuel",
+      "developers": [
+        "Yunogames"
+      ],
+      "publishers": [
+        "Yunogames"
+      ],
+      "releaseRaw": "1 Dec, 2026",
+      "releaseDate": "2026-12-01",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "12,49€",
+        "cents": 1249,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "genreIds": [
+        4,
+        23,
+        28,
+        18,
+        2
+      ],
+      "featureIds": [
+        2,
+        22,
+        28,
+        30,
+        66,
+        68,
+        76,
+        80,
+        74,
+        55,
+        56,
+        57,
+        58,
+        79,
+        69,
+        23,
+        15,
+        25,
+        17,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-02"
     }
   },
   "skills-raids": {
