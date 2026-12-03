@@ -7528,8 +7528,59 @@
   "dawn-of-war-4": {
     "slug": "dawn-of-war-4",
     "name": "Dawn of War 4",
-    "steam": null,
-    "reason": "introuvable"
+    "steam": {
+      "appId": 2272360,
+      "steamName": "Warhammer 40,000: Dawn of War IV",
+      "confidence": "manuel",
+      "developers": [
+        "KING Art"
+      ],
+      "publishers": [
+        "Deep Silver"
+      ],
+      "releaseRaw": "3 Dec, 2026",
+      "releaseDate": "2026-12-03",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "59,99€",
+        "cents": 5999,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        1,
+        2
+      ],
+      "featureIds": [
+        2,
+        1,
+        49,
+        36,
+        9,
+        38,
+        22,
+        29,
+        67,
+        66,
+        68,
+        78,
+        80,
+        74,
+        79,
+        69,
+        23,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-03"
+    }
   },
   "dead-as-disco": {
     "slug": "dead-as-disco",
@@ -9688,6 +9739,57 @@
       "fetchedAt": "2026-10-08"
     }
   },
+  "dumpster-gang": {
+    "slug": "dumpster-gang",
+    "name": "Dumpster Gang",
+    "steam": {
+      "appId": 2870790,
+      "steamName": "Dumpster Gang",
+      "confidence": "exact",
+      "developers": [
+        "Coyote House Games"
+      ],
+      "publishers": [
+        "Curve Games"
+      ],
+      "releaseRaw": "3 Dec, 2026",
+      "releaseDate": "2026-12-03",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "9,99€",
+        "cents": 999,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        1,
+        4,
+        23,
+        28
+      ],
+      "featureIds": [
+        2,
+        1,
+        9,
+        38,
+        22,
+        28,
+        68,
+        69,
+        23,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-03"
+    }
+  },
   "dungeon-inn": {
     "slug": "dungeon-inn",
     "name": "Dungeon Inn",
@@ -11704,6 +11806,53 @@
         }
       },
       "fetchedAt": "2026-09-27"
+    }
+  },
+  "fantasy-blacksmith-simulator": {
+    "slug": "fantasy-blacksmith-simulator",
+    "name": "Fantasy Blacksmith Simulator",
+    "steam": {
+      "appId": 4461460,
+      "steamName": "Fantasy Blacksmith Simulator",
+      "confidence": "exact",
+      "developers": [
+        "CozyPlay"
+      ],
+      "publishers": [
+        "Polden Publishing"
+      ],
+      "releaseRaw": "3 Dec, 2026",
+      "releaseDate": "2026-12-03",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "12,99€",
+        "cents": 1299,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        4,
+        23,
+        28
+      ],
+      "featureIds": [
+        2,
+        1,
+        9,
+        38,
+        22,
+        15,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-03"
     }
   },
   "far-far-west": {
@@ -16510,6 +16659,51 @@
       "metacritic": null,
       "reviews": null,
       "fetchedAt": "2026-10-13"
+    }
+  },
+  "hunger": {
+    "slug": "hunger",
+    "name": "HUNGER",
+    "steam": {
+      "appId": 1752080,
+      "steamName": "HUNGER",
+      "confidence": "exact",
+      "developers": [
+        "GOOD FUN CORP"
+      ],
+      "publishers": [
+        "GOOD FUN CORP"
+      ],
+      "releaseRaw": "3 Dec, 2026",
+      "releaseDate": "2026-12-03",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "39,95€",
+        "cents": 3995,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        1,
+        3,
+        70
+      ],
+      "featureIds": [
+        1,
+        49,
+        36,
+        9,
+        38
+      ],
+      "earlyAccess": true,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-03"
     }
   },
   "hydra-heli-2": {
@@ -25372,9 +25566,9 @@
       "publishers": [
         "Ubisoft"
       ],
-      "releaseRaw": "1 Oct, 2026",
-      "releaseDate": "2026-10-01",
-      "comingSoon": true,
+      "releaseRaw": "3 Dec, 2026",
+      "releaseDate": "2026-12-03",
+      "comingSoon": false,
       "price": {
         "isFree": false,
         "formatted": "39,99€",
@@ -25402,6 +25596,7 @@
         27,
         22,
         28,
+        29,
         60,
         80,
         74,
@@ -25414,7 +25609,7 @@
       "earlyAccess": false,
       "metacritic": null,
       "reviews": null,
-      "fetchedAt": "2026-08-23"
+      "fetchedAt": "2026-12-03"
     }
   },
   "rd-racing": {
