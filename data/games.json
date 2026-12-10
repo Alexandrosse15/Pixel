@@ -1052,6 +1052,53 @@
       "fetchedAt": "2026-08-23"
     }
   },
+  "airsoft-online": {
+    "slug": "airsoft-online",
+    "name": "Airsoft Online",
+    "steam": {
+      "appId": 2932450,
+      "steamName": "Airsoft Online",
+      "confidence": "exact",
+      "developers": [
+        "Pixomnia Studio"
+      ],
+      "publishers": [
+        "Pixomnia Studio"
+      ],
+      "releaseRaw": "10 Dec, 2026",
+      "releaseDate": "2026-12-10",
+      "comingSoon": true,
+      "price": null,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        1,
+        28,
+        18,
+        70
+      ],
+      "featureIds": [
+        1,
+        49,
+        36,
+        22,
+        28,
+        68,
+        74,
+        55,
+        57,
+        69,
+        62
+      ],
+      "earlyAccess": true,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
+    }
+  },
   "akatori": {
     "slug": "akatori",
     "name": "Akatori",
@@ -2300,6 +2347,47 @@
       "fetchedAt": "2026-11-27"
     }
   },
+  "army-factory": {
+    "slug": "army-factory",
+    "name": "Army Factory",
+    "steam": {
+      "appId": 5094230,
+      "steamName": "Army Factory",
+      "confidence": "exact",
+      "developers": [
+        "Summit Studio"
+      ],
+      "publishers": [
+        "Summit Studio"
+      ],
+      "releaseRaw": "10 Dec, 2026",
+      "releaseDate": "2026-12-10",
+      "comingSoon": true,
+      "price": null,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        1,
+        23,
+        28,
+        2
+      ],
+      "featureIds": [
+        2,
+        22,
+        68,
+        69,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
+    }
+  },
   "artillery-miner": {
     "slug": "artillery-miner",
     "name": "Artillery Miner",
@@ -2626,6 +2714,64 @@
       "fetchedAt": "2026-08-23"
     }
   },
+  "attack-on-titan-3-a-o-t-3": {
+    "slug": "attack-on-titan-3-a-o-t-3",
+    "name": "Attack on Titan 3 / A.O.T. 3",
+    "steam": {
+      "appId": 2916700,
+      "steamName": "Attack on Titan 3 / A.O.T. 3",
+      "confidence": "manuel",
+      "developers": [
+        "KOEI TECMO GAMES CO., LTD."
+      ],
+      "publishers": [
+        "KOEI TECMO GAMES CO., LTD."
+      ],
+      "releaseRaw": "9 Dec, 2026",
+      "releaseDate": "2026-12-09",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "69,99€",
+        "cents": 6999,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        1
+      ],
+      "featureIds": [
+        2,
+        22,
+        28,
+        64,
+        67,
+        66,
+        68,
+        78,
+        75,
+        80,
+        74,
+        57,
+        58,
+        59,
+        69,
+        65,
+        70,
+        23,
+        61,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
+    }
+  },
   "australia-did-it-end-of-the-world-railway-defense-business": {
     "slug": "australia-did-it-end-of-the-world-railway-defense-business",
     "name": "Australia Did It: End-of-the-World Railway Defense Business",
@@ -2719,6 +2865,59 @@
         }
       },
       "fetchedAt": "2026-08-23"
+    }
+  },
+  "auto-immune": {
+    "slug": "auto-immune",
+    "name": "Auto Immune",
+    "steam": {
+      "appId": 2139330,
+      "steamName": "Auto Immune",
+      "confidence": "exact",
+      "developers": [
+        "Distant Signal Games"
+      ],
+      "publishers": [
+        "Distant Signal Games"
+      ],
+      "releaseRaw": "7 Dec, 2026",
+      "releaseDate": "2026-12-07",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "9,75€",
+        "cents": 975,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        4,
+        2,
+        70
+      ],
+      "featureIds": [
+        2,
+        1,
+        49,
+        36,
+        22,
+        67,
+        68,
+        76,
+        80,
+        74,
+        69,
+        23,
+        62
+      ],
+      "earlyAccess": true,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
     }
   },
   "avatar-legends-the-fighting-game": {
@@ -3126,6 +3325,53 @@
       "fetchedAt": "2026-08-23"
     }
   },
+  "banniere-pourpre-la-guerre-de-liberation": {
+    "slug": "banniere-pourpre-la-guerre-de-liberation",
+    "name": "Bannière Pourpre: La Guerre de Libération",
+    "steam": {
+      "appId": 4168190,
+      "steamName": "Crimson Banner: War of Liberation",
+      "confidence": "manuel",
+      "developers": [
+        "赤旗制作组"
+      ],
+      "publishers": [
+        "赤旗制作组"
+      ],
+      "releaseRaw": "6 Dec, 2026",
+      "releaseDate": "2026-12-06",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "9,69€",
+        "cents": 969,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "genreIds": [
+        28,
+        2
+      ],
+      "featureIds": [
+        2,
+        22,
+        64,
+        68,
+        80,
+        74,
+        79,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
+    }
+  },
   "barfender-co-op-bar-simulator": {
     "slug": "barfender-co-op-bar-simulator",
     "name": "Barfender: CO-OP Bar Simulator",
@@ -3188,6 +3434,43 @@
         }
       },
       "fetchedAt": "2026-10-13"
+    }
+  },
+  "basileia": {
+    "slug": "basileia",
+    "name": "Basileia",
+    "steam": {
+      "appId": 5637240,
+      "steamName": "Basileia",
+      "confidence": "exact",
+      "developers": [
+        "Lost Ram Games"
+      ],
+      "publishers": [
+        "Lost Ram Games"
+      ],
+      "releaseRaw": "10 Dec, 2026",
+      "releaseDate": "2026-12-10",
+      "comingSoon": true,
+      "price": null,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        28,
+        2
+      ],
+      "featureIds": [
+        2,
+        23,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
     }
   },
   "batomon-showdown": {
@@ -4276,6 +4559,64 @@
       "fetchedAt": "2026-12-02"
     }
   },
+  "blood-of-rome": {
+    "slug": "blood-of-rome",
+    "name": "Blood of Rome",
+    "steam": {
+      "appId": 2659460,
+      "steamName": "Blood of Rome",
+      "confidence": "exact",
+      "developers": [
+        "Pixelatus"
+      ],
+      "publishers": [
+        "Pixelatus"
+      ],
+      "releaseRaw": "8 Dec, 2026",
+      "releaseDate": "2026-12-08",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "9,69€",
+        "cents": 969,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        1,
+        23,
+        3,
+        2
+      ],
+      "featureIds": [
+        2,
+        1,
+        9,
+        38,
+        22,
+        28,
+        64,
+        67,
+        68,
+        78,
+        74,
+        55,
+        56,
+        57,
+        58,
+        23,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
+    }
+  },
   "bloodletter": {
     "slug": "bloodletter",
     "name": "BLOODLETTER",
@@ -4553,6 +4894,46 @@
         }
       },
       "fetchedAt": "2026-08-23"
+    }
+  },
+  "borderfall": {
+    "slug": "borderfall",
+    "name": "Borderfall",
+    "steam": {
+      "appId": 5545430,
+      "steamName": "Borderfall",
+      "confidence": "exact",
+      "developers": [
+        "Dev Kacper"
+      ],
+      "publishers": [
+        "Dev Kacper"
+      ],
+      "releaseRaw": "December 2026",
+      "releaseDate": "2026-12",
+      "comingSoon": true,
+      "price": null,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        28,
+        2
+      ],
+      "featureIds": [
+        2,
+        1,
+        49,
+        36,
+        17,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
     }
   },
   "box-knight": {
@@ -6058,6 +6439,57 @@
       "fetchedAt": "2026-08-23"
     }
   },
+  "citystate-metropolis": {
+    "slug": "citystate-metropolis",
+    "name": "Citystate Metropolis",
+    "steam": {
+      "appId": 2828020,
+      "steamName": "Citystate Metropolis",
+      "confidence": "exact",
+      "developers": [
+        "Andy Sztark"
+      ],
+      "publishers": [
+        "Andy Sztark"
+      ],
+      "releaseRaw": "10 Dec, 2026",
+      "releaseDate": "2026-12-10",
+      "comingSoon": true,
+      "price": null,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        4,
+        23,
+        28,
+        2,
+        37,
+        70
+      ],
+      "featureIds": [
+        2,
+        22,
+        30,
+        67,
+        68,
+        76,
+        80,
+        74,
+        79,
+        69,
+        23,
+        17,
+        62
+      ],
+      "earlyAccess": true,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
+    }
+  },
   "clair-obscur-expedition-33": {
     "slug": "clair-obscur-expedition-33",
     "name": "Clair Obscur Expedition 33",
@@ -7523,6 +7955,56 @@
       "metacritic": null,
       "reviews": null,
       "fetchedAt": "2026-12-02"
+    }
+  },
+  "datacenter-tycoon": {
+    "slug": "datacenter-tycoon",
+    "name": "DataCenter Tycoon",
+    "steam": {
+      "appId": 5458740,
+      "steamName": "DataCenter Tycoon",
+      "confidence": "exact",
+      "developers": [
+        "BaquDev"
+      ],
+      "publishers": [
+        "BaquDev"
+      ],
+      "releaseRaw": "10 Dec, 2026",
+      "releaseDate": "2026-12-10",
+      "comingSoon": true,
+      "price": null,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        4,
+        23,
+        28,
+        2
+      ],
+      "featureIds": [
+        2,
+        1,
+        9,
+        38,
+        22,
+        64,
+        67,
+        68,
+        74,
+        79,
+        69,
+        65,
+        23,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
     }
   },
   "dawn-of-war-4": {
@@ -9343,6 +9825,49 @@
       "fetchedAt": "2026-10-13"
     }
   },
+  "dragon-s-brew": {
+    "slug": "dragon-s-brew",
+    "name": "Dragon's Brew",
+    "steam": {
+      "appId": 3168560,
+      "steamName": "Dragon's Brew",
+      "confidence": "exact",
+      "developers": [
+        "Radic Creative"
+      ],
+      "publishers": [
+        "Isolated Games Publishing",
+        "IndieArk"
+      ],
+      "releaseRaw": "10 Dec, 2026",
+      "releaseDate": "2026-12-10",
+      "comingSoon": true,
+      "price": null,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "genreIds": [
+        4,
+        23,
+        3,
+        28,
+        70
+      ],
+      "featureIds": [
+        2,
+        68,
+        74,
+        23,
+        62
+      ],
+      "earlyAccess": true,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
+    }
+  },
   "dragon-shelter": {
     "slug": "dragon-shelter",
     "name": "Dragon Shelter",
@@ -10859,6 +11384,59 @@
         "label": null
       },
       "fetchedAt": "2026-08-23"
+    }
+  },
+  "elements-destiny": {
+    "slug": "elements-destiny",
+    "name": "Elements Destiny",
+    "steam": {
+      "appId": 1635500,
+      "steamName": "Elements Destiny",
+      "confidence": "exact",
+      "developers": [
+        "ShrooMoon UG"
+      ],
+      "publishers": [
+        "Deck13"
+      ],
+      "releaseRaw": "8 Dec, 2026",
+      "releaseDate": "2026-12-08",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "23,99€",
+        "cents": 2399,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "genreIds": [
+        25,
+        23,
+        3
+      ],
+      "featureIds": [
+        2,
+        22,
+        28,
+        13,
+        68,
+        78,
+        75,
+        74,
+        55,
+        57,
+        69,
+        23,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
     }
   },
   "elsewar": {
@@ -12797,6 +13375,55 @@
       "fetchedAt": "2026-11-06"
     }
   },
+  "flightline-airline-sim": {
+    "slug": "flightline-airline-sim",
+    "name": "Flightline: Airline Sim",
+    "steam": {
+      "appId": 4745300,
+      "steamName": "Flightline: Airline Sim",
+      "confidence": "exact",
+      "developers": [
+        "Team Flightline"
+      ],
+      "publishers": [
+        "Team Flightline"
+      ],
+      "releaseRaw": "11 Dec, 2026",
+      "releaseDate": "2026-12-11",
+      "comingSoon": true,
+      "price": null,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "genreIds": [
+        23,
+        28,
+        2,
+        70
+      ],
+      "featureIds": [
+        2,
+        22,
+        30,
+        64,
+        67,
+        68,
+        78,
+        80,
+        74,
+        79,
+        23,
+        15,
+        62
+      ],
+      "earlyAccess": true,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
+    }
+  },
   "flow-of-war": {
     "slug": "flow-of-war",
     "name": "Flow Of War",
@@ -13319,6 +13946,51 @@
         }
       },
       "fetchedAt": "2026-08-23"
+    }
+  },
+  "fpv-military-kamikaze-drone-simulator": {
+    "slug": "fpv-military-kamikaze-drone-simulator",
+    "name": "FPV Military Kamikaze Drone Simulator",
+    "steam": {
+      "appId": 2987920,
+      "steamName": "FPV Military Kamikaze Drone Simulator",
+      "confidence": "exact",
+      "developers": [
+        "Nova Fortuna Games"
+      ],
+      "publishers": [
+        "Nova Fortuna Games"
+      ],
+      "releaseRaw": "9 Dec, 2026",
+      "releaseDate": "2026-12-09",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "7,79€",
+        "cents": 779,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        1,
+        28,
+        70
+      ],
+      "featureIds": [
+        2,
+        60,
+        18,
+        23,
+        62
+      ],
+      "earlyAccess": true,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
     }
   },
   "friendly-steps": {
@@ -15228,6 +15900,64 @@
       "fetchedAt": "2026-08-23"
     }
   },
+  "guns-of-eschaton": {
+    "slug": "guns-of-eschaton",
+    "name": "Guns of Eschaton",
+    "steam": {
+      "appId": 3734220,
+      "steamName": "Guns of Eschaton",
+      "confidence": "exact",
+      "developers": [
+        "Eschatology Entertainment"
+      ],
+      "publishers": [
+        "4Divinity"
+      ],
+      "releaseRaw": "7 Dec, 2026",
+      "releaseDate": "2026-12-07",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "49,99€",
+        "cents": 4999,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        1,
+        3
+      ],
+      "featureIds": [
+        2,
+        1,
+        49,
+        36,
+        9,
+        38,
+        22,
+        28,
+        29,
+        68,
+        74,
+        55,
+        56,
+        57,
+        58,
+        69,
+        70,
+        23,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
+    }
+  },
   "gurei": {
     "slug": "gurei",
     "name": "Gurei",
@@ -15658,6 +16388,61 @@
         }
       },
       "fetchedAt": "2026-10-13"
+    }
+  },
+  "havencraft": {
+    "slug": "havencraft",
+    "name": "HavenCraft",
+    "steam": {
+      "appId": 2481240,
+      "steamName": "HavenCraft",
+      "confidence": "exact",
+      "developers": [
+        "Dionic Software"
+      ],
+      "publishers": [
+        "Dionic Software"
+      ],
+      "releaseRaw": "9 Dec, 2026",
+      "releaseDate": "2026-12-09",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "19,99€",
+        "cents": 1999,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        23,
+        28,
+        70
+      ],
+      "featureIds": [
+        2,
+        1,
+        9,
+        38,
+        28,
+        64,
+        68,
+        80,
+        74,
+        57,
+        58,
+        79,
+        69,
+        23,
+        62
+      ],
+      "earlyAccess": true,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
     }
   },
   "hearse-hero": {
@@ -16347,6 +17132,50 @@
       "fetchedAt": "2026-08-23"
     }
   },
+  "hold-the-mine": {
+    "slug": "hold-the-mine",
+    "name": "Hold The Mine",
+    "steam": {
+      "appId": 3164960,
+      "steamName": "Hold The Mine",
+      "confidence": "exact",
+      "developers": [
+        "Hookaria Games"
+      ],
+      "publishers": [
+        "Goblinz Publishing",
+        "Gamirror Games"
+      ],
+      "releaseRaw": "17 Feb, 2026",
+      "releaseDate": "2026-02-17",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "14,99€",
+        "cents": 1499,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        2,
+        70
+      ],
+      "featureIds": [
+        2,
+        22,
+        25,
+        62
+      ],
+      "earlyAccess": true,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
+    }
+  },
   "honeycomb-the-world-beyond": {
     "slug": "honeycomb-the-world-beyond",
     "name": "Honeycomb: The World Beyond",
@@ -16389,6 +17218,65 @@
       "metacritic": null,
       "reviews": null,
       "fetchedAt": "2026-09-08"
+    }
+  },
+  "hoop-land": {
+    "slug": "hoop-land",
+    "name": "Hoop Land",
+    "steam": {
+      "appId": 2453660,
+      "steamName": "Hoop Land",
+      "confidence": "exact",
+      "developers": [
+        "Koality Game"
+      ],
+      "publishers": [
+        "Koality Game"
+      ],
+      "releaseRaw": "21 Oct, 2025",
+      "releaseDate": "2025-10-21",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "14,79€",
+        "cents": 1479,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "genreIds": [
+        28,
+        18,
+        70
+      ],
+      "featureIds": [
+        2,
+        1,
+        49,
+        37,
+        9,
+        39,
+        24,
+        30,
+        68,
+        78,
+        55,
+        56,
+        57,
+        58,
+        79,
+        18,
+        23,
+        44,
+        62
+      ],
+      "earlyAccess": true,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
     }
   },
   "horse-racing-manager": {
@@ -16613,6 +17501,52 @@
         }
       },
       "fetchedAt": "2026-08-23"
+    }
+  },
+  "how-to-hunt": {
+    "slug": "how-to-hunt",
+    "name": "How to Hunt",
+    "steam": {
+      "appId": 5208540,
+      "steamName": "How to Hunt",
+      "confidence": "exact",
+      "developers": [
+        "Lazy Turtle Games"
+      ],
+      "publishers": [
+        "Polden Publishing"
+      ],
+      "releaseRaw": "9 Dec, 2026",
+      "releaseDate": "2026-12-09",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "6,49€",
+        "cents": 649,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        1,
+        23,
+        28
+      ],
+      "featureIds": [
+        2,
+        1,
+        9,
+        38,
+        22,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
     }
   },
   "hubert": {
@@ -17035,6 +17969,55 @@
       "fetchedAt": "2026-08-23"
     }
   },
+  "idle-war-legion-ww2": {
+    "slug": "idle-war-legion-ww2",
+    "name": "Idle War Legion: WW2",
+    "steam": {
+      "appId": 5480090,
+      "steamName": "Idle War Legion: WW2",
+      "confidence": "exact",
+      "developers": [
+        "IronBitGame"
+      ],
+      "publishers": [
+        "IronBitGame",
+        "FilterGame"
+      ],
+      "releaseRaw": "9 Dec, 2026",
+      "releaseDate": "2026-12-09",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "6,79€",
+        "cents": 679,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        28
+      ],
+      "featureIds": [
+        2,
+        22,
+        68,
+        76,
+        80,
+        74,
+        79,
+        23,
+        25,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
+    }
+  },
   "igtap-an-incremental-game-that-s-also-a-platformer": {
     "slug": "igtap-an-incremental-game-that-s-also-a-platformer",
     "name": "IGTAP: an Incremental Game That's Also a Platformer",
@@ -17258,6 +18241,96 @@
         }
       },
       "fetchedAt": "2026-09-12"
+    }
+  },
+  "inn-over-your-head": {
+    "slug": "inn-over-your-head",
+    "name": "Inn Over Your Head",
+    "steam": {
+      "appId": 4231210,
+      "steamName": "Inn Over Your Head",
+      "confidence": "exact",
+      "developers": [
+        "Tanner Maxwell"
+      ],
+      "publishers": [
+        "Tanner Maxwell"
+      ],
+      "releaseRaw": "9 Dec, 2026",
+      "releaseDate": "2026-12-09",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "14,49€",
+        "cents": 1449,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        28,
+        2
+      ],
+      "featureIds": [
+        2,
+        22,
+        23,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
+    }
+  },
+  "international-football-manager-27": {
+    "slug": "international-football-manager-27",
+    "name": "International Football Manager 27",
+    "steam": {
+      "appId": 4540240,
+      "steamName": "International Football Manager 27",
+      "confidence": "exact",
+      "developers": [
+        "UPLAY Online"
+      ],
+      "publishers": [
+        "UPLAY Online"
+      ],
+      "releaseRaw": "10 Dec, 2026",
+      "releaseDate": "2026-12-10",
+      "comingSoon": true,
+      "price": null,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "genreIds": [
+        28,
+        18,
+        2
+      ],
+      "featureIds": [
+        2,
+        22,
+        29,
+        30,
+        68,
+        78,
+        80,
+        74,
+        79,
+        23,
+        15,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
     }
   },
   "invincible-vs": {
@@ -20083,6 +21156,59 @@
       "fetchedAt": "2026-11-27"
     }
   },
+  "mar-millions-are-rising": {
+    "slug": "mar-millions-are-rising",
+    "name": "MAR: Millions Are Rising",
+    "steam": {
+      "appId": 5167550,
+      "steamName": "MAR: Millions Are Rising",
+      "confidence": "exact",
+      "developers": [
+        "Samharia Studios"
+      ],
+      "publishers": [
+        "Samharia Studios"
+      ],
+      "releaseRaw": "9 Dec, 2026",
+      "releaseDate": "2026-12-09",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "7,79€",
+        "cents": 779,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "genreIds": [
+        1,
+        4,
+        23,
+        28,
+        2
+      ],
+      "featureIds": [
+        2,
+        22,
+        67,
+        68,
+        78,
+        76,
+        80,
+        74,
+        79,
+        23,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
+    }
+  },
   "mars-attracts": {
     "slug": "mars-attracts",
     "name": "Mars Attracts",
@@ -20597,6 +21723,54 @@
         "label": null
       },
       "fetchedAt": "2026-08-23"
+    }
+  },
+  "meltdown-crew": {
+    "slug": "meltdown-crew",
+    "name": "Meltdown Crew",
+    "steam": {
+      "appId": 4824220,
+      "steamName": "Meltdown Crew",
+      "confidence": "exact",
+      "developers": [
+        "Meltdown Games"
+      ],
+      "publishers": [
+        "Duhndal"
+      ],
+      "releaseRaw": "10 Dec, 2026",
+      "releaseDate": "2026-12-10",
+      "comingSoon": true,
+      "price": null,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        1,
+        28,
+        2
+      ],
+      "featureIds": [
+        2,
+        1,
+        9,
+        38,
+        22,
+        67,
+        68,
+        78,
+        74,
+        69,
+        70,
+        23,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
     }
   },
   "meowgic": {
@@ -21282,6 +22456,54 @@
         }
       },
       "fetchedAt": "2026-08-23"
+    }
+  },
+  "mmos-mmo-simulator": {
+    "slug": "mmos-mmo-simulator",
+    "name": "MMOS: MMO Simulator",
+    "steam": {
+      "appId": 4873130,
+      "steamName": "MMOS: MMO Simulator",
+      "confidence": "exact",
+      "developers": [
+        "SwiftSync"
+      ],
+      "publishers": [
+        "SwiftSync"
+      ],
+      "releaseRaw": "11 Dec, 2026",
+      "releaseDate": "2026-12-11",
+      "comingSoon": true,
+      "price": null,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        4,
+        23,
+        28
+      ],
+      "featureIds": [
+        2,
+        22,
+        30,
+        67,
+        66,
+        68,
+        78,
+        76,
+        80,
+        74,
+        79,
+        23,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
     }
   },
   "model-kit-shop-simulator": {
@@ -23115,6 +24337,49 @@
       "fetchedAt": "2026-08-23"
     }
   },
+  "one-billion-ducks": {
+    "slug": "one-billion-ducks",
+    "name": "One Billion Ducks",
+    "steam": {
+      "appId": 4462830,
+      "steamName": "One Billion Ducks",
+      "confidence": "exact",
+      "developers": [
+        "Kukatoo"
+      ],
+      "publishers": [
+        "Kukatoo"
+      ],
+      "releaseRaw": "10 Dec, 2026",
+      "releaseDate": "2026-12-10",
+      "comingSoon": true,
+      "price": null,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        28
+      ],
+      "featureIds": [
+        2,
+        22,
+        67,
+        66,
+        68,
+        74,
+        79,
+        69,
+        23,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
+    }
+  },
   "one-last-hand": {
     "slug": "one-last-hand",
     "name": "One Last Hand",
@@ -24125,6 +25390,54 @@
         }
       },
       "fetchedAt": "2026-08-23"
+    }
+  },
+  "path-of-exile-2": {
+    "slug": "path-of-exile-2",
+    "name": "Path of Exile 2",
+    "steam": {
+      "appId": 2694490,
+      "steamName": "Path of Exile 2",
+      "confidence": "exact",
+      "developers": [
+        "Grinding Gear Games"
+      ],
+      "publishers": [
+        "Grinding Gear Games"
+      ],
+      "releaseRaw": "6 Dec, 2024",
+      "releaseDate": "2024-12-06",
+      "comingSoon": false,
+      "price": null,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        1,
+        25,
+        29,
+        3,
+        70
+      ],
+      "featureIds": [
+        2,
+        1,
+        20,
+        9,
+        38,
+        28,
+        55,
+        56,
+        57,
+        58,
+        61
+      ],
+      "earlyAccess": true,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
     }
   },
   "pathogenic": {
@@ -25717,6 +27030,51 @@
       "fetchedAt": "2026-08-23"
     }
   },
+  "red-rising": {
+    "slug": "red-rising",
+    "name": "Red Rising",
+    "steam": {
+      "appId": 4653530,
+      "steamName": "Red Rising",
+      "confidence": "exact",
+      "developers": [
+        "Emerald City Games"
+      ],
+      "publishers": [
+        "Emerald City Games"
+      ],
+      "releaseRaw": "10 Dec, 2026",
+      "releaseDate": "2026-12-10",
+      "comingSoon": true,
+      "price": null,
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "genreIds": [
+        4,
+        2
+      ],
+      "featureIds": [
+        2,
+        1,
+        49,
+        36,
+        22,
+        68,
+        78,
+        80,
+        74,
+        79,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
+    }
+  },
   "red-tape-rampage": {
     "slug": "red-tape-rampage",
     "name": "Red Tape Rampage",
@@ -26726,6 +28084,58 @@
       "fetchedAt": "2026-08-23"
     }
   },
+  "rule-of-iron-dark-age": {
+    "slug": "rule-of-iron-dark-age",
+    "name": "Rule of Iron: Dark Age",
+    "steam": {
+      "appId": 4010050,
+      "steamName": "Rule of Iron: Dark Age",
+      "confidence": "exact",
+      "developers": [
+        "Eisengeist Studio"
+      ],
+      "publishers": [
+        "Eisengeist Studio"
+      ],
+      "releaseRaw": "8 Dec, 2026",
+      "releaseDate": "2026-12-08",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "33,99€",
+        "cents": 3399,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        1,
+        28,
+        2
+      ],
+      "featureIds": [
+        2,
+        22,
+        30,
+        67,
+        66,
+        68,
+        78,
+        80,
+        74,
+        69,
+        23,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
+    }
+  },
   "runeomicon": {
     "slug": "runeomicon",
     "name": "Runeomicon",
@@ -27514,6 +28924,58 @@
         }
       },
       "fetchedAt": "2026-08-23"
+    }
+  },
+  "send-more-men": {
+    "slug": "send-more-men",
+    "name": "SEND MORE MEN",
+    "steam": {
+      "appId": 5571410,
+      "steamName": "SEND MORE MEN",
+      "confidence": "exact",
+      "developers": [
+        "Loktar"
+      ],
+      "publishers": [
+        "Loktar"
+      ],
+      "releaseRaw": "10 Dec, 2026",
+      "releaseDate": "2026-12-10",
+      "comingSoon": true,
+      "price": null,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": true
+      },
+      "genreIds": [
+        1,
+        23,
+        28,
+        2,
+        70
+      ],
+      "featureIds": [
+        2,
+        1,
+        49,
+        36,
+        9,
+        38,
+        22,
+        64,
+        68,
+        78,
+        74,
+        69,
+        18,
+        23,
+        62
+      ],
+      "earlyAccess": true,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
     }
   },
   "sensory-overload": {
@@ -30270,14 +31732,19 @@
       "publishers": [
         "RedOctane Games"
       ],
-      "releaseRaw": "2026",
-      "releaseDate": null,
-      "comingSoon": true,
-      "price": null,
+      "releaseRaw": "9 Dec, 2026",
+      "releaseDate": "2026-12-09",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "39,99€",
+        "cents": 3999,
+        "currency": "EUR"
+      },
       "platforms": {
         "windows": true,
         "mac": false,
-        "linux": false
+        "linux": true
       },
       "genreIds": [
         1
@@ -30292,16 +31759,18 @@
         38,
         39,
         24,
+        22,
         28,
         57,
         58,
+        23,
         44,
         62
       ],
       "earlyAccess": false,
       "metacritic": null,
       "reviews": null,
-      "fetchedAt": "2026-08-23"
+      "fetchedAt": "2026-12-10"
     }
   },
   "star-citizen": {
@@ -30909,6 +32378,51 @@
     "name": "Steel Fortress Awakening",
     "steam": null,
     "reason": "introuvable"
+  },
+  "steel-wolverines-modern-armored-combat": {
+    "slug": "steel-wolverines-modern-armored-combat",
+    "name": "Steel Wolverines: Modern Armored Combat",
+    "steam": {
+      "appId": 5112150,
+      "steamName": "Steel Wolverines: Modern Armored Combat",
+      "confidence": "exact",
+      "developers": [
+        "TboneWargames"
+      ],
+      "publishers": [
+        "TboneWargames"
+      ],
+      "releaseRaw": "7 Dec, 2026",
+      "releaseDate": "2026-12-07",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "10,49€",
+        "cents": 1049,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        2,
+        70
+      ],
+      "featureIds": [
+        2,
+        22,
+        30,
+        23,
+        17,
+        62
+      ],
+      "earlyAccess": true,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
+    }
   },
   "steins-gate-re-boot": {
     "slug": "steins-gate-re-boot",
@@ -31945,6 +33459,55 @@
       "fetchedAt": "2026-08-23"
     }
   },
+  "sushi-on-wheels": {
+    "slug": "sushi-on-wheels",
+    "name": "Sushi On Wheels",
+    "steam": {
+      "appId": 3749760,
+      "steamName": "Sushi On Wheels",
+      "confidence": "exact",
+      "developers": [
+        "Greene Rapture"
+      ],
+      "publishers": [
+        "Rogue Duck Interactive",
+        "Gamersky Games"
+      ],
+      "releaseRaw": "7 Dec, 2026",
+      "releaseDate": "2026-12-07",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "13,49€",
+        "cents": 1349,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "genreIds": [
+        4,
+        23,
+        28
+      ],
+      "featureIds": [
+        2,
+        22,
+        28,
+        67,
+        68,
+        69,
+        70,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
+    }
+  },
   "swarmdustry": {
     "slug": "swarmdustry",
     "name": "Swarmdustry",
@@ -32178,6 +33741,55 @@
       "fetchedAt": "2026-08-23"
     }
   },
+  "talk-of-the-tavern": {
+    "slug": "talk-of-the-tavern",
+    "name": "Talk Of The Tavern",
+    "steam": {
+      "appId": 4994640,
+      "steamName": "Talk Of The Tavern",
+      "confidence": "exact",
+      "developers": [
+        "Chalktray Studios LLC"
+      ],
+      "publishers": [
+        "Chalktray Studios LLC"
+      ],
+      "releaseRaw": "11 Dec, 2026",
+      "releaseDate": "2026-12-11",
+      "comingSoon": true,
+      "price": null,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        1,
+        25,
+        3,
+        2
+      ],
+      "featureIds": [
+        2,
+        1,
+        49,
+        36,
+        22,
+        66,
+        68,
+        78,
+        75,
+        74,
+        23,
+        15,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
+    }
+  },
   "tape-to-tape": {
     "slug": "tape-to-tape",
     "name": "Tape to Tape",
@@ -32391,6 +34003,62 @@
       "metacritic": null,
       "reviews": null,
       "fetchedAt": "2026-11-16"
+    }
+  },
+  "team-buddies": {
+    "slug": "team-buddies",
+    "name": "Team Buddies",
+    "steam": {
+      "appId": 3521810,
+      "steamName": "Team Buddies",
+      "confidence": "exact",
+      "developers": [
+        "Kaeru Interactive",
+        "Hiroshi Shimizu"
+      ],
+      "publishers": [
+        "Kaeru Interactive"
+      ],
+      "releaseRaw": "6 Dec, 2026",
+      "releaseDate": "2026-12-06",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "14,99€",
+        "cents": 1499,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        1,
+        25,
+        4,
+        23,
+        2
+      ],
+      "featureIds": [
+        2,
+        1,
+        49,
+        36,
+        37,
+        24,
+        22,
+        28,
+        57,
+        58,
+        23,
+        25,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
     }
   },
   "tears-of-metal": {
@@ -32675,6 +34343,60 @@
         }
       },
       "fetchedAt": "2026-08-23"
+    }
+  },
+  "that-damn-grass": {
+    "slug": "that-damn-grass",
+    "name": "That Damn Grass",
+    "steam": {
+      "appId": 5355460,
+      "steamName": "That Damn Grass",
+      "confidence": "exact",
+      "developers": [
+        "Polygon Paradise Studio"
+      ],
+      "publishers": [
+        "Polygon Paradise Studio"
+      ],
+      "releaseRaw": "10 Dec, 2026",
+      "releaseDate": "2026-12-10",
+      "comingSoon": true,
+      "price": null,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        4,
+        23,
+        28,
+        2
+      ],
+      "featureIds": [
+        2,
+        1,
+        9,
+        38,
+        22,
+        28,
+        68,
+        80,
+        74,
+        55,
+        56,
+        79,
+        69,
+        65,
+        70,
+        23,
+        25,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
     }
   },
   "the-adventures-of-elliot-the-millennium-tales": {
@@ -33570,6 +35292,52 @@
       "fetchedAt": "2026-08-23"
     }
   },
+  "the-regreening": {
+    "slug": "the-regreening",
+    "name": "The Regreening",
+    "steam": {
+      "appId": 3419080,
+      "steamName": "The Regreening",
+      "confidence": "exact",
+      "developers": [
+        "Positive Impact Games"
+      ],
+      "publishers": [
+        "ByteRockers' Games",
+        "Gamirror Games"
+      ],
+      "releaseRaw": "5 Dec, 2026",
+      "releaseDate": "2026-12-05",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "15,49€",
+        "cents": 1549,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        4,
+        23,
+        28
+      ],
+      "featureIds": [
+        2,
+        22,
+        68,
+        74,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
+    }
+  },
   "the-relic-first-guardian": {
     "slug": "the-relic-first-guardian",
     "name": "The Relic: First Guardian",
@@ -34114,6 +35882,56 @@
       "metacritic": null,
       "reviews": null,
       "fetchedAt": "2026-08-23"
+    }
+  },
+  "theatre-of-war-rearmed": {
+    "slug": "theatre-of-war-rearmed",
+    "name": "Theatre of War: Rearmed",
+    "steam": {
+      "appId": 2097940,
+      "steamName": "Theatre of War: Rearmed",
+      "confidence": "exact",
+      "developers": [
+        "Sergey Solomanichev",
+        "Fulqrum Publishing"
+      ],
+      "publishers": [
+        "Fulqrum Publishing"
+      ],
+      "releaseRaw": "9 Dec, 2026",
+      "releaseDate": "2026-12-09",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "11,99€",
+        "cents": 1199,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        2
+      ],
+      "featureIds": [
+        2,
+        1,
+        49,
+        36,
+        47,
+        9,
+        38,
+        48,
+        22,
+        23,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
     }
   },
   "there-is-no-lore": {
@@ -35194,6 +37012,56 @@
       "fetchedAt": "2026-11-16"
     }
   },
+  "trollheim-gnomes": {
+    "slug": "trollheim-gnomes",
+    "name": "TROLLHEIM: GNOMES",
+    "steam": {
+      "appId": 4139890,
+      "steamName": "TROLLHEIM: GNOMES",
+      "confidence": "exact",
+      "developers": [
+        "Trollheim ",
+        "Off-leash Interactive "
+      ],
+      "publishers": [
+        "Trollheim ",
+        "Fireshine Games"
+      ],
+      "releaseRaw": "7 Dec, 2026",
+      "releaseDate": "2026-12-07",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "24,99€",
+        "cents": 2499,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        1,
+        25,
+        23,
+        70
+      ],
+      "featureIds": [
+        2,
+        1,
+        9,
+        38,
+        74,
+        79,
+        62
+      ],
+      "earlyAccess": true,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
+    }
+  },
   "truckful": {
     "slug": "truckful",
     "name": "Truckful",
@@ -35571,6 +37439,56 @@
       "metacritic": null,
       "reviews": null,
       "fetchedAt": "2026-11-05"
+    }
+  },
+  "unharvest": {
+    "slug": "unharvest",
+    "name": "Unharvest",
+    "steam": {
+      "appId": 5138990,
+      "steamName": "Unharvest",
+      "confidence": "exact",
+      "developers": [
+        "SkorpionDev"
+      ],
+      "publishers": [
+        "SkorpionDev"
+      ],
+      "releaseRaw": "7 Dec, 2026",
+      "releaseDate": "2026-12-07",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "6,79€",
+        "cents": 679,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        4,
+        28
+      ],
+      "featureIds": [
+        2,
+        22,
+        28,
+        68,
+        80,
+        74,
+        79,
+        69,
+        23,
+        15,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
     }
   },
   "union-of-rivals": {
@@ -37764,6 +39682,103 @@
         }
       },
       "fetchedAt": "2026-08-23"
+    }
+  },
+  "winter-resort-simulator-3": {
+    "slug": "winter-resort-simulator-3",
+    "name": "Winter Resort Simulator 3",
+    "steam": {
+      "appId": 3764730,
+      "steamName": "Winter Resort Simulator 3",
+      "confidence": "exact",
+      "developers": [
+        "Simuverse Interactive"
+      ],
+      "publishers": [
+        "Aerosoft GmbH"
+      ],
+      "releaseRaw": "10 Dec, 2026",
+      "releaseDate": "2026-12-10",
+      "comingSoon": true,
+      "price": null,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        28
+      ],
+      "featureIds": [
+        2,
+        1,
+        9,
+        38,
+        22,
+        28,
+        23,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
+    }
+  },
+  "wish-upon-a-llama": {
+    "slug": "wish-upon-a-llama",
+    "name": "Wish Upon A Llama",
+    "steam": {
+      "appId": 2262630,
+      "steamName": "Wish Upon A Llama",
+      "confidence": "exact",
+      "developers": [
+        "Millionhare Studios"
+      ],
+      "publishers": [
+        "Whitethorn Games"
+      ],
+      "releaseRaw": "9 Dec, 2026",
+      "releaseDate": "2026-12-09",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "19,49€",
+        "cents": 1949,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "genreIds": [
+        4,
+        23,
+        3,
+        28,
+        2
+      ],
+      "featureIds": [
+        2,
+        22,
+        28,
+        64,
+        67,
+        66,
+        82,
+        68,
+        78,
+        75,
+        80,
+        74,
+        79,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-10"
     }
   },
   "witchspire": {
