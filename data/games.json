@@ -202,6 +202,57 @@
       "fetchedAt": "2026-08-23"
     }
   },
+  "50-trillion-grains-of-sand": {
+    "slug": "50-trillion-grains-of-sand",
+    "name": "50 Trillion Grains Of Sand",
+    "steam": {
+      "appId": 5589520,
+      "steamName": "50 Trillion Grains Of Sand",
+      "confidence": "exact",
+      "developers": [
+        "Shy Gekko"
+      ],
+      "publishers": [
+        "Shy Gekko"
+      ],
+      "releaseRaw": "16 Dec, 2026",
+      "releaseDate": "2026-12-16",
+      "comingSoon": true,
+      "price": null,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        4,
+        23,
+        28
+      ],
+      "featureIds": [
+        2,
+        1,
+        9,
+        38,
+        22,
+        28,
+        64,
+        67,
+        66,
+        68,
+        80,
+        74,
+        79,
+        69,
+        23,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-16"
+    }
+  },
   "9-kings": {
     "slug": "9-kings",
     "name": "9 Kings",
@@ -419,6 +470,49 @@
         }
       },
       "fetchedAt": "2026-10-01"
+    }
+  },
+  "act-normal": {
+    "slug": "act-normal",
+    "name": "Act Normal",
+    "steam": {
+      "appId": 4929280,
+      "steamName": "Act Normal",
+      "confidence": "exact",
+      "developers": [
+        "Signal-Null"
+      ],
+      "publishers": [
+        "Signal-Null"
+      ],
+      "releaseRaw": "15 Dec, 2026",
+      "releaseDate": "2026-12-15",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "6,19€",
+        "cents": 619,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        4,
+        23
+      ],
+      "featureIds": [
+        1,
+        49,
+        36,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-16"
     }
   },
   "active-matter": {
@@ -1903,6 +1997,46 @@
         }
       },
       "fetchedAt": "2026-08-23"
+    }
+  },
+  "antopolis-the-ant-colony-simulator": {
+    "slug": "antopolis-the-ant-colony-simulator",
+    "name": "Antopolis: The Ant Colony Simulator",
+    "steam": {
+      "appId": 4910350,
+      "steamName": "Antopolis: The Ant Colony Simulator",
+      "confidence": "exact",
+      "developers": [
+        "Emily Horton"
+      ],
+      "publishers": [
+        "Turtletop Software"
+      ],
+      "releaseRaw": "16 Dec, 2026",
+      "releaseDate": "2026-12-16",
+      "comingSoon": true,
+      "price": null,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        23,
+        28,
+        2,
+        70
+      ],
+      "featureIds": [
+        2,
+        22,
+        15,
+        62
+      ],
+      "earlyAccess": true,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-16"
     }
   },
   "approximately-up": {
@@ -8547,6 +8681,52 @@
       "fetchedAt": "2026-08-23"
     }
   },
+  "defilade": {
+    "slug": "defilade",
+    "name": "Defilade",
+    "steam": {
+      "appId": 5246700,
+      "steamName": "Defilade",
+      "confidence": "exact",
+      "developers": [
+        "RBGames"
+      ],
+      "publishers": [
+        "RBGames"
+      ],
+      "releaseRaw": "15 Dec, 2026",
+      "releaseDate": "2026-12-15",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "18,53€",
+        "cents": 1853,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "genreIds": [
+        2,
+        70
+      ],
+      "featureIds": [
+        2,
+        1,
+        49,
+        36,
+        9,
+        38,
+        62
+      ],
+      "earlyAccess": true,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-16"
+    }
+  },
   "deified": {
     "slug": "deified",
     "name": "Deified",
@@ -10313,6 +10493,49 @@
       "metacritic": null,
       "reviews": null,
       "fetchedAt": "2026-12-03"
+    }
+  },
+  "dune-mechanic-survive-the-steampunk-era": {
+    "slug": "dune-mechanic-survive-the-steampunk-era",
+    "name": "Dune Mechanic : Survive The Steampunk Era",
+    "steam": {
+      "appId": 1426870,
+      "steamName": "Dune Mechanic : Survive The Steampunk Era",
+      "confidence": "manuel",
+      "developers": [
+        "Heaven Brotherhood"
+      ],
+      "publishers": [
+        "Heaven Brotherhood",
+        "TheGamesFortress"
+      ],
+      "releaseRaw": "12 Dec, 2026",
+      "releaseDate": "2026-12-12",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "14,79€",
+        "cents": 1479,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        28,
+        70
+      ],
+      "featureIds": [
+        2,
+        23,
+        62
+      ],
+      "earlyAccess": true,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-16"
     }
   },
   "dungeon-inn": {
@@ -16979,6 +17202,56 @@
       "fetchedAt": "2026-08-23"
     }
   },
+  "hexagod": {
+    "slug": "hexagod",
+    "name": "Hexagod",
+    "steam": {
+      "appId": 3059390,
+      "steamName": "Hexagod",
+      "confidence": "exact",
+      "developers": [
+        "False Peak Games",
+        "Aarimous"
+      ],
+      "publishers": [
+        "False Peak Games"
+      ],
+      "releaseRaw": "15 Dec, 2026",
+      "releaseDate": "2026-12-15",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "7,79€",
+        "cents": 779,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "genreIds": [
+        4,
+        23,
+        2
+      ],
+      "featureIds": [
+        2,
+        22,
+        28,
+        55,
+        56,
+        57,
+        58,
+        23,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-16"
+    }
+  },
   "heya-sumo-manager": {
     "slug": "heya-sumo-manager",
     "name": "Heya! Sumo Manager",
@@ -23038,6 +23311,48 @@
         }
       },
       "fetchedAt": "2026-08-23"
+    }
+  },
+  "mothership-the-last-stand": {
+    "slug": "mothership-the-last-stand",
+    "name": "MOTHERSHIP: The Last Stand",
+    "steam": {
+      "appId": 5375740,
+      "steamName": "MOTHERSHIP: The Last Stand",
+      "confidence": "exact",
+      "developers": [
+        "Trevor Parker"
+      ],
+      "publishers": [
+        "Trevor Games"
+      ],
+      "releaseRaw": "14 Dec, 2026",
+      "releaseDate": "2026-12-14",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "11,49€",
+        "cents": 1149,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        1,
+        2
+      ],
+      "featureIds": [
+        2,
+        22,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-16"
     }
   },
   "mouse-p-i-for-hire": {
