@@ -1,0 +1,59 @@
+# Publication programmee des articles.
+#
+# Les articles dont la date (et l'heure, champ `time`) est dans le futur ne
+# s'affichent qu'apres une reconstruction du site. Trois fois par jour, cette
+# action regarde si un article est arrive a son heure depuis le passage precedent
+# et, si oui, declenche un redeploiement Vercel via le deploy hook.
+#
+# Creneaux : 7 h, 12 h et 18 h, heure de Paris en hiver (une heure plus tard en
+# ete, GitHub ne connait que l'heure UTC). GitHub peut retarder une execution
+# programmee de quelques dizaines de minutes.
+#
+# Secret requis : VERCEL_DEPLOY_HOOK_URL (Vercel > projet pixel > Settings > Git > Deploy Hooks).
+
+name: Publication programmee
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+    - cron: '0 11 * * *'
+    - cron: '0 17 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Redeployer meme sans article a publier'
+        type: boolean
+        default: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Articles arrives a leur heure ?
+        id: check
+        env:
+          # Depuis le creneau precedent, plus une heure de marge pour les retards de GitHub.
+          WINDOW_HOURS: ${{ github.event.schedule == '0 6 * * *' && '14' || github.event.schedule == '0 11 * * *' && '6' || github.event.schedule == '0 17 * * *' && '7' || '24' }}
+        run: |
+          if node scripts/scheduled-publish-check.mjs; then
+            echo "due=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "due=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Redeploiement Vercel
+        if: steps.check.outputs.due == 'true' || inputs.force
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK_URL }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "::error::Secret VERCEL_DEPLOY_HOOK_URL absent"
+            exit 1
+          fi
+          curl -fsS -X POST "$HOOK" > /dev/null
+          echo "Redeploiement demande."

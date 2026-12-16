@@ -5,6 +5,7 @@ slug: "hoop-land-test"
 category: "tests"
 excerpt: "2D basketball, real ball physics, Tim Kitzrow on the mic and career, campus and franchise modes. No microtransactions, for 15 euros."
 date: "2026-12-10"
+time: "19:30"
 author: "Alexandrosse"
 readTime: "4 min"
 score: 8.5

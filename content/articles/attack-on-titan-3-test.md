@@ -5,6 +5,7 @@ slug: "attack-on-titan-3-test"
 category: "tests"
 excerpt: "L'intégralité de l'histoire, les neuf Titans enfin jouables en combat et un système de manoeuvre plus libre. Le jeu Attack on Titan le plus complet."
 date: "2026-12-10"
+time: "18:00"
 author: "Alexandrosse"
 readTime: "4 min"
 score: 7

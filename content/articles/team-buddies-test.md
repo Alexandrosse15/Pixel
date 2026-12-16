@@ -5,6 +5,7 @@ slug: "team-buddies-test"
 category: "tests"
 excerpt: "Le jeu de stratégie-action le plus barré de la PlayStation revient avec du multijoueur en ligne. Le bonheur des retrouvailles, avec quelques réserves."
 date: "2026-12-10"
+time: "20:00"
 author: "Alexandrosse"
 readTime: "4 min"
 score: 7

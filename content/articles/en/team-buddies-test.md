@@ -5,6 +5,7 @@ slug: "team-buddies-test"
 category: "tests"
 excerpt: "The PlayStation's wackiest action strategy game returns with online multiplayer. A joyful reunion, with a few reservations."
 date: "2026-12-10"
+time: "20:00"
 author: "Alexandrosse"
 readTime: "4 min"
 score: 7

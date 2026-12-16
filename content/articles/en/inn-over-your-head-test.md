@@ -5,6 +5,7 @@ slug: "inn-over-your-head-test"
 category: "tests"
 excerpt: "A tavern funding a deadly dungeon right below it. A clever, funny, gently cynical incremental game that does not overstay its welcome."
 date: "2026-12-10"
+time: "16:00"
 author: "Alexandrosse"
 readTime: "3 min"
 score: 8

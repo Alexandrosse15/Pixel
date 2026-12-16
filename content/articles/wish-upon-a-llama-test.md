@@ -5,6 +5,7 @@ slug: "wish-upon-a-llama-test"
 category: "tests"
 excerpt: "Plus de 50 races, une vraie génétique, une ville pleine de personnages et des adoptions à réussir. Le jeu cosy de l'hiver est arrivé."
 date: "2026-12-10"
+time: "19:00"
 author: "Alexandrosse"
 readTime: "3 min"
 score: 8

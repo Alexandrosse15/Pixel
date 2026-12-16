@@ -5,6 +5,7 @@ slug: "hexagod-test"
 category: "tests"
 excerpt: "Place hexes, exploit adjacency bonuses and find the relic that sends your score through the roof. A clever pocket roguelike."
 date: "2026-12-16"
+time: "07:30"
 author: "Alexandrosse"
 readTime: "3 min"
 score: 7.5

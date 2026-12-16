@@ -5,6 +5,7 @@ slug: "hexagod-test"
 category: "tests"
 excerpt: "Placer des hexagones, exploiter les bonus d'adjacence et trouver la relique qui fait exploser le score. Un roguelike de poche très malin."
 date: "2026-12-16"
+time: "07:30"
 author: "Alexandrosse"
 readTime: "3 min"
 score: 7.5

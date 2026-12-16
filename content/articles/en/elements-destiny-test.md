@@ -5,6 +5,7 @@ slug: "elements-destiny-test"
 category: "tests"
 excerpt: "Elemental clans, an ancient threat and writing that cares for its heroes. A long-awaited indie RPG, and a successful one."
 date: "2026-12-10"
+time: "17:00"
 author: "Alexandrosse"
 readTime: "3 min"
 score: 8

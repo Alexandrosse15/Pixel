@@ -5,6 +5,7 @@ slug: "the-regreening-test"
 category: "tests"
 excerpt: "Un désert à reverdir, des animaux à faire revenir et des esprits anciens à rencontrer. Un jeu cosy qui a vraiment quelque chose à dire."
 date: "2026-12-10"
+time: "16:30"
 author: "Alexandrosse"
 readTime: "3 min"
 score: 8

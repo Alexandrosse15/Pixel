@@ -5,6 +5,7 @@ slug: "antopolis-test"
 category: "tests"
 excerpt: "A nuptial flight, a nest dug tile by tile and thousands of workers. At ant scale, a robin is a dragon."
 date: "2026-12-16"
+time: "08:30"
 author: "Alexandrosse"
 readTime: "3 min"
 score: 8

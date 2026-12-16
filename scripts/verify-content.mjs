@@ -84,6 +84,7 @@ function check(file, slug, isEn) {
   if (data.score !== undefined && !SCORED.includes(data.category)) problems.push(`score sur une categorie ${data.category}`)
   if (data.score !== undefined && (data.score < 0 || data.score > 10)) problems.push(`score hors bornes (${data.score})`)
   if (data.date && !/^\d{4}-\d{2}-\d{2}$/.test(String(data.date))) problems.push(`date mal formee "${data.date}"`)
+  if (data.time !== undefined && !/^([01]\d|2[0-3]):[0-5]\d$/.test(String(data.time))) problems.push(`heure mal formee "${data.time}" (attendu HH:MM, heure de Paris, entre guillemets)`)
 
   // --- fichiers reellement presents (ce qu'un 404 en production donnerait) ---
   const assets = [...content.matchAll(/!\[[^\]]*\]\((\/[^)\s]+)\)/g)].map((m) => m[1])

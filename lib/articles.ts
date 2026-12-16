@@ -14,6 +14,10 @@ export interface Article {
   category: Category
   excerpt: string
   date: string
+  /** Heure de publication optionnelle, "HH:MM" heure de Paris. */
+  time?: string
+  /** Instant de publication (ms), calcule depuis date + time en heure de Paris. */
+  publishedAt: number
   author: string
   readTime: string
   score?: number
@@ -30,6 +34,37 @@ export interface Article {
   pdfTitle?: string
   pdfPages?: number
   pdfSize?: string
+}
+
+/** Duree pendant laquelle un article marque `featured` reste dans le bandeau d'accueil. */
+const FEATURED_MAX_AGE_MS = 7 * 24 * 60 * 60 * 1000
+
+/**
+ * Convertit une date "YYYY-MM-DD" et une heure "HH:MM" (heure de Paris, ete
+ * comme hiver) en timestamp. Sans heure, l'article est publie a minuit.
+ */
+export function parisTimestamp(date: string, time?: string): number {
+  const dm = /^(\d{4})-(\d{2})-(\d{2})$/.exec(date)
+  if (!dm) return new Date(date).getTime()
+  const tm = /^(\d{1,2}):(\d{2})$/.exec(time ?? '') ?? [null, '0', '0']
+  const guess = Date.UTC(+dm[1], +dm[2] - 1, +dm[3], +tm[1]!, +tm[2]!)
+  const parts = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'Europe/Paris', hourCycle: 'h23',
+    year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit',
+  }).formatToParts(new Date(guess))
+  const get = (type: string) => Number(parts.find((x) => x.type === type)?.value)
+  const asParis = Date.UTC(get('year'), get('month') - 1, get('day'), get('hour'), get('minute'))
+  return guess - (asParis - guess)
+}
+
+/** Un article programme (date ou heure dans le futur) reste invisible partout. */
+export function isPublished(a: Pick<Article, 'publishedAt'>, now = Date.now()): boolean {
+  return a.publishedAt <= now
+}
+
+/** Bandeau d'accueil : l'article `featured` le plus recent s'il a moins de 7 jours, sinon le plus recent tout court. */
+export function pickFeatured(all: Article[], now = Date.now()): Article | null {
+  return all.find((a) => a.featured && now - a.publishedAt < FEATURED_MAX_AGE_MS) ?? all[0] ?? null
 }
 
 function contentDir(locale = 'fr') {
@@ -55,6 +90,8 @@ function parseFile(slug: string, locale = 'fr'): Article | null {
       category: data.category as Category,
       excerpt: data.excerpt as string,
       date: data.date as string,
+      time: data.time ? String(data.time) : undefined,
+      publishedAt: parisTimestamp(String(data.date), data.time ? String(data.time) : undefined),
       author: data.author as string,
       readTime: data.readTime as string,
       score: data.score as number | undefined,
@@ -86,13 +123,14 @@ export function getAllArticles(locale = 'fr'): Article[] {
     .filter((name) => name.endsWith('.md') && !name.startsWith('_'))
     .map((name) => name.replace(/\.md$/, ''))
 
-  const articles = slugs
+  const now = Date.now()
+  const articles = (slugs
     .map((slug) => parseFile(slug, locale))
-    .filter(Boolean) as Article[]
+    .filter(Boolean) as Article[])
+    .filter((a) => isPublished(a, now))
 
-  return articles.sort(
-    (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()
-  )
+  // Plus recent d'abord ; a egalite (meme jour sans heure), ordre des fichiers.
+  return articles.sort((a, b) => b.publishedAt - a.publishedAt)
 }
 
 export function getArticlesByCategory(category: Category, locale = 'fr'): Article[] {
@@ -100,12 +138,12 @@ export function getArticlesByCategory(category: Category, locale = 'fr'): Articl
 }
 
 export function getFeaturedArticle(locale = 'fr'): Article | null {
-  const all = getAllArticles(locale)
-  return all.find((a) => a.featured) ?? all[0] ?? null
+  return pickFeatured(getAllArticles(locale))
 }
 
 export function getArticleBySlug(slug: string, locale = 'fr'): Article | null {
-  return parseFile(slug, locale)
+  const article = parseFile(slug, locale)
+  return article && isPublished(article) ? article : null
 }
 
 export function getRelatedArticles(

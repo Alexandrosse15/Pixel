@@ -5,6 +5,7 @@ slug: "guns-of-eschaton-test"
 category: "tests"
 excerpt: "An apocalyptic occult Western, Viktor Antonov's touch and duels where every bullet counts. A fascinating first-person Souls-like."
 date: "2026-12-10"
+time: "18:30"
 author: "Alexandrosse"
 readTime: "4 min"
 score: 7.5

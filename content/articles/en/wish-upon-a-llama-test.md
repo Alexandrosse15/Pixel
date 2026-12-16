@@ -5,6 +5,7 @@ slug: "wish-upon-a-llama-test"
 category: "tests"
 excerpt: "More than 50 breeds, real genetics, a town full of characters and adoptions to get right. The cosy game of the winter has arrived."
 date: "2026-12-10"
+time: "19:00"
 author: "Alexandrosse"
 readTime: "3 min"
 score: 8

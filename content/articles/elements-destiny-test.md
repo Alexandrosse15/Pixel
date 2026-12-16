@@ -5,6 +5,7 @@ slug: "elements-destiny-test"
 category: "tests"
 excerpt: "Des clans élémentaires, une menace ancienne et une écriture qui soigne ses héros. Un RPG indépendant attendu de longue date, et réussi."
 date: "2026-12-10"
+time: "17:00"
 author: "Alexandrosse"
 readTime: "3 min"
 score: 8

@@ -5,6 +5,7 @@ slug: "attack-on-titan-3-test"
 category: "tests"
 excerpt: "The entire story, all nine Titans finally in battle and freer ODM movement. The most complete Attack on Titan game."
 date: "2026-12-10"
+time: "18:00"
 author: "Alexandrosse"
 readTime: "4 min"
 score: 7

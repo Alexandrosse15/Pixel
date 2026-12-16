@@ -5,6 +5,7 @@ slug: "the-regreening-test"
 category: "tests"
 excerpt: "A desert to turn green, animals to bring back and ancient spirits to meet. A cosy game that genuinely has something to say."
 date: "2026-12-10"
+time: "16:30"
 author: "Alexandrosse"
 readTime: "3 min"
 score: 8

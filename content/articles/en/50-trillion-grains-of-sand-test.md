@@ -5,6 +5,7 @@ slug: "50-trillion-grains-of-sand-test"
 category: "tests"
 excerpt: "You dig with a spoon, the sand collapses, you start again. All the way up to an air strike. An absurd, satisfying incremental, in co-op."
 date: "2026-12-16"
+time: "08:00"
 author: "Alexandrosse"
 readTime: "3 min"
 score: 7.5

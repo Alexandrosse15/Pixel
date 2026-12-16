@@ -1,4 +1,4 @@
-import { getAllArticles } from '@/lib/articles'
+import { getAllArticles, pickFeatured } from '@/lib/articles'
 import { enrichArticlesWithCovers } from '@/lib/igdb'
 import { getT, type Locale } from '@/lib/i18n'
 import HeroArticle from '@/components/HeroArticle'
@@ -55,7 +55,7 @@ export default async function HomePage({ params }: Props) {
   const h = t.home
 
   const all = await enrichArticlesWithCovers(getAllArticles(locale))
-  const featured = all.find((a) => a.featured) ?? all[0] ?? null
+  const featured = pickFeatured(all)
   const latestArticles = all.slice(0, 6)
   const tests = all.filter((a) => a.category === 'tests')
   const previews = all.filter((a) => a.category === 'previews')

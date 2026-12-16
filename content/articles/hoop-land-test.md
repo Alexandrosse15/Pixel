@@ -5,6 +5,7 @@ slug: "hoop-land-test"
 category: "tests"
 excerpt: "Du basket en 2D, une vraie physique de balle, Tim Kitzrow au micro et des modes carrière, campus et franchise. Sans microtransaction, à 15 euros."
 date: "2026-12-10"
+time: "19:30"
 author: "Alexandrosse"
 readTime: "4 min"
 score: 8.5

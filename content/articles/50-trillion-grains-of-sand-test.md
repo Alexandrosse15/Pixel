@@ -5,6 +5,7 @@ slug: "50-trillion-grains-of-sand-test"
 category: "tests"
 excerpt: "On creuse à la cuillère, le sable s'effondre, on recommence. Jusqu'à la frappe aérienne. Un incrémental absurde et satisfaisant, en coop."
 date: "2026-12-16"
+time: "08:00"
 author: "Alexandrosse"
 readTime: "3 min"
 score: 7.5

@@ -5,6 +5,7 @@ slug: "steel-wolverines-test"
 category: "tests"
 excerpt: "Hexes, thermals, drones and smoke: a demanding turn-based wargame, modern in its interface and old-school at heart."
 date: "2026-12-10"
+time: "17:30"
 author: "Alexandrosse"
 readTime: "3 min"
 score: 8

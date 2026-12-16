@@ -5,6 +5,7 @@ slug: "inn-over-your-head-test"
 category: "tests"
 excerpt: "Une taverne qui finance un donjon mortel juste en dessous. Un jeu incrémental malin, drôle et gentiment cynique, qui ne s'étire pas trop."
 date: "2026-12-10"
+time: "16:00"
 author: "Alexandrosse"
 readTime: "3 min"
 score: 8

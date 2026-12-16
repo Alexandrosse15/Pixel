@@ -5,6 +5,7 @@ slug: "antopolis-test"
 category: "tests"
 excerpt: "Un vol nuptial, un nid creusé case par case et des milliers d'ouvrières. À l'échelle d'une fourmi, un rouge-gorge est un dragon."
 date: "2026-12-16"
+time: "08:30"
 author: "Alexandrosse"
 readTime: "3 min"
 score: 8

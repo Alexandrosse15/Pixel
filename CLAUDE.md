@@ -52,6 +52,12 @@ Le contenu ne doit PAS se ressembler d'un article à l'autre. Ces règles primen
 
 L'utilisateur donne souvent juste nom du jeu + angle. Faire recherche web (nom exact, studio, statut, genre, réception), images, rédaction FR + EN selon les règles ci-dessus. Vérifier les doublons (article déjà existant) avant d'écrire. Signaler tout écart (jeu introuvable, pas sorti, angle factuellement faux).
 
+## Ordre d'affichage et publication programmee
+
+- `time: "HH:MM"` (heure de Paris, toujours entre guillemets) est optionnel et se place juste sous `date`, identique en FR et EN. Il ordonne les articles d'une meme journee : sans heure, un article est a minuit, donc derriere ceux qui en ont une. Sur une grosse fournee, donner une heure aux 3 a 6 articles phares pour qu'ils ouvrent la grille de l'accueil (6 places seulement).
+- Le bandeau d'accueil prend l'article `featured: true` le plus recent s'il a moins de 7 jours, sinon le plus recent tout court. Ne plus compter sur `featured` pour une mise en avant durable.
+- Une `date` (ou `date` + `time`) dans le futur rend l'article invisible partout (accueil, rubriques, sitemap, flux, page) jusqu'a une reconstruction posterieure. Pour etaler une fournee sur plusieurs jours, programmer les dates : l'action GitHub `publication-programmee` redeploie le site a 7 h, 12 h et 18 h (heure d'hiver) quand un article est arrive a son heure. Choisir de preference ces creneaux. `node scripts/scheduled-publish-check.mjs 48` liste ce qui est du et ce qui reste programme.
+
 ## Affiliation / pub
 
 - Lien Gamesplanet (`buyUrl` avec `?ref=insertcoins`) uniquement si le jeu y est réellement vendu (vérifier). Jamais de lien mort.

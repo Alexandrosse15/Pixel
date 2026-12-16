@@ -5,6 +5,7 @@ slug: "defilade-test"
 category: "tests"
 excerpt: "Couverts, tranchées, brancardiers et sauvetages à la corde : des soldats d'une intelligence rare. Le RTS surprise de décembre."
 date: "2026-12-16"
+time: "09:00"
 author: "Alexandrosse"
 readTime: "4 min"
 score: 8

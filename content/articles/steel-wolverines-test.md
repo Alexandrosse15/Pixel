@@ -5,6 +5,7 @@ slug: "steel-wolverines-test"
 category: "tests"
 excerpt: "Hexagones, thermique, drones et fumigènes : un wargame au tour par tour exigeant, moderne dans l'interface et à l'ancienne dans l'âme."
 date: "2026-12-10"
+time: "17:30"
 author: "Alexandrosse"
 readTime: "3 min"
 score: 8

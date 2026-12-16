@@ -5,6 +5,7 @@ slug: "defilade-test"
 category: "tests"
 excerpt: "Cover, trenches, stretcher bearers and rope rescues: soldiers with rare intelligence. December's surprise RTS."
 date: "2026-12-16"
+time: "09:00"
 author: "Alexandrosse"
 readTime: "4 min"
 score: 8
