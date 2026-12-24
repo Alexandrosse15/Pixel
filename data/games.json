@@ -8511,6 +8511,63 @@
       "fetchedAt": "2026-11-03"
     }
   },
+  "deckterra": {
+    "slug": "deckterra",
+    "name": "DeckTerra",
+    "steam": {
+      "appId": 3760980,
+      "steamName": "DeckTerra",
+      "confidence": "exact",
+      "developers": [
+        "Murray Smith"
+      ],
+      "publishers": [
+        "Murray Smith",
+        "Blue Ocean Games"
+      ],
+      "releaseRaw": "22 Dec, 2026",
+      "releaseDate": "2026-12-22",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "19,49€",
+        "cents": 1949,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "genreIds": [
+        4,
+        23,
+        28,
+        2,
+        70
+      ],
+      "featureIds": [
+        2,
+        22,
+        64,
+        67,
+        66,
+        68,
+        75,
+        76,
+        74,
+        79,
+        65,
+        77,
+        23,
+        62
+      ],
+      "earlyAccess": true,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-24"
+    }
+  },
   "deep-dish-dungeon": {
     "slug": "deep-dish-dungeon",
     "name": "Deep Dish Dungeon",
@@ -11887,6 +11944,47 @@
       "fetchedAt": "2026-08-23"
     }
   },
+  "endeavor-rite-of-passage": {
+    "slug": "endeavor-rite-of-passage",
+    "name": "Endeavor: Rite of Passage",
+    "steam": {
+      "appId": 1737110,
+      "steamName": "Endeavor: Rite of Passage",
+      "confidence": "exact",
+      "developers": [
+        "Nate Emigh"
+      ],
+      "publishers": [
+        "Nate Emigh"
+      ],
+      "releaseRaw": "18 Dec, 2026",
+      "releaseDate": "2026-12-18",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "19,50€",
+        "cents": 1950,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        23,
+        2
+      ],
+      "featureIds": [
+        2,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-24"
+    }
+  },
   "endless-legend-2": {
     "slug": "endless-legend-2",
     "name": "ENDLESS Legend 2",
@@ -14592,6 +14690,63 @@
       "metacritic": null,
       "reviews": null,
       "fetchedAt": "2026-09-01"
+    }
+  },
+  "galaxy-unwritten": {
+    "slug": "galaxy-unwritten",
+    "name": "Galaxy Unwritten",
+    "steam": {
+      "appId": 5489350,
+      "steamName": "Galaxy Unwritten",
+      "confidence": "exact",
+      "developers": [
+        "Exopoint Initiative"
+      ],
+      "publishers": [
+        "Exopoint Initiative"
+      ],
+      "releaseRaw": "18 Dec, 2026",
+      "releaseDate": "2026-12-18",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "19,49€",
+        "cents": 1949,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        1,
+        23,
+        28,
+        2
+      ],
+      "featureIds": [
+        2,
+        1,
+        9,
+        38,
+        48,
+        22,
+        30,
+        67,
+        66,
+        68,
+        78,
+        74,
+        79,
+        69,
+        23,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-24"
     }
   },
   "gallipoli": {
@@ -17449,6 +17604,77 @@
       "fetchedAt": "2026-12-10"
     }
   },
+  "homeguard": {
+    "slug": "homeguard",
+    "name": "Homeguard",
+    "steam": {
+      "appId": 4502660,
+      "steamName": "Homeguard",
+      "confidence": "exact",
+      "developers": [
+        "Pull of the Deep"
+      ],
+      "publishers": [
+        "Pull of the Deep"
+      ],
+      "releaseRaw": "21 Dec, 2026",
+      "releaseDate": "2026-12-21",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "10,25€",
+        "cents": 1025,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": true
+      },
+      "genreIds": [
+        1,
+        4,
+        23,
+        2
+      ],
+      "featureIds": [
+        2,
+        1,
+        9,
+        38,
+        39,
+        24,
+        27,
+        22,
+        28,
+        64,
+        67,
+        66,
+        68,
+        78,
+        75,
+        76,
+        80,
+        74,
+        55,
+        56,
+        57,
+        58,
+        79,
+        59,
+        69,
+        23,
+        15,
+        25,
+        44,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-24"
+    }
+  },
   "honeycomb-the-world-beyond": {
     "slug": "honeycomb-the-world-beyond",
     "name": "Honeycomb: The World Beyond",
@@ -18974,6 +19200,56 @@
         }
       },
       "fetchedAt": "2026-08-23"
+    }
+  },
+  "isekai-guardians": {
+    "slug": "isekai-guardians",
+    "name": "Isekai Guardians",
+    "steam": {
+      "appId": 4171130,
+      "steamName": "Isekai Guardians",
+      "confidence": "exact",
+      "developers": [
+        "Aikasy GmbH"
+      ],
+      "publishers": [
+        "Aikasy GmbH"
+      ],
+      "releaseRaw": "18 Dec, 2026",
+      "releaseDate": "2026-12-18",
+      "comingSoon": false,
+      "price": {
+        "isFree": true
+      },
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "genreIds": [
+        4,
+        29,
+        3,
+        28,
+        37,
+        70
+      ],
+      "featureIds": [
+        1,
+        20,
+        49,
+        36,
+        9,
+        38,
+        27,
+        35,
+        68,
+        62
+      ],
+      "earlyAccess": true,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-24"
     }
   },
   "isekai-waifu-overlord": {
@@ -22298,6 +22574,62 @@
       "fetchedAt": "2026-10-19"
     }
   },
+  "mike-goes-on-hike": {
+    "slug": "mike-goes-on-hike",
+    "name": "Mike goes on hike",
+    "steam": {
+      "appId": 912000,
+      "steamName": "Mike goes on hike",
+      "confidence": "exact",
+      "developers": [
+        "Lazy Raccoon Games"
+      ],
+      "publishers": [
+        "Lazy Raccoon Games",
+        " Arkuda Inc."
+      ],
+      "releaseRaw": "21 Dec, 2026",
+      "releaseDate": "2026-12-21",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "9,69€",
+        "cents": 969,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        25,
+        23,
+        28,
+        70
+      ],
+      "featureIds": [
+        2,
+        22,
+        28,
+        64,
+        67,
+        82,
+        68,
+        80,
+        74,
+        79,
+        69,
+        65,
+        23,
+        62
+      ],
+      "earlyAccess": true,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-24"
+    }
+  },
   "mimicry": {
     "slug": "mimicry",
     "name": "Mimicry!",
@@ -23471,6 +23803,48 @@
       "fetchedAt": "2026-08-23"
     }
   },
+  "mud-and-blood": {
+    "slug": "mud-and-blood",
+    "name": "Mud and Blood",
+    "steam": {
+      "appId": 1391530,
+      "steamName": "Mud and Blood",
+      "confidence": "exact",
+      "developers": [
+        "urbgames"
+      ],
+      "publishers": [
+        "urbgames"
+      ],
+      "releaseRaw": "21 Dec, 2026",
+      "releaseDate": "2026-12-21",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "10,79€",
+        "cents": 1079,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        1,
+        25,
+        2
+      ],
+      "featureIds": [
+        2,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-24"
+    }
+  },
   "museologist-tidy-up-the-museum": {
     "slug": "museologist-tidy-up-the-museum",
     "name": "Museologist: Tidy Up the Museum!",
@@ -23881,6 +24255,99 @@
         }
       },
       "fetchedAt": "2026-10-08"
+    }
+  },
+  "netherwyn": {
+    "slug": "netherwyn",
+    "name": "Netherwyn",
+    "steam": {
+      "appId": 2558300,
+      "steamName": "Netherwyn",
+      "confidence": "exact",
+      "developers": [
+        "Pyro Games"
+      ],
+      "publishers": [
+        "Pyro Games"
+      ],
+      "releaseRaw": "19 Dec, 2026",
+      "releaseDate": "2026-12-19",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "14,49€",
+        "cents": 1449,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "genreIds": [
+        1,
+        23,
+        3,
+        70
+      ],
+      "featureIds": [
+        2,
+        1,
+        9,
+        38,
+        28,
+        55,
+        56,
+        57,
+        58,
+        62
+      ],
+      "earlyAccess": true,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-24"
+    }
+  },
+  "new-dawn-protocol": {
+    "slug": "new-dawn-protocol",
+    "name": "New Dawn Protocol",
+    "steam": {
+      "appId": 5061380,
+      "steamName": "New Dawn Protocol",
+      "confidence": "exact",
+      "developers": [
+        "UNMS"
+      ],
+      "publishers": [
+        "UNMS"
+      ],
+      "releaseRaw": "18 Dec, 2026",
+      "releaseDate": "2026-12-18",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "28,99€",
+        "cents": 2899,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "genreIds": [
+        23,
+        28,
+        2
+      ],
+      "featureIds": [
+        2,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-24"
     }
   },
   "nightmare-frontier": {
@@ -25260,6 +25727,61 @@
         }
       },
       "fetchedAt": "2026-08-23"
+    }
+  },
+  "orion": {
+    "slug": "orion",
+    "name": "ORION",
+    "steam": {
+      "appId": 4914960,
+      "steamName": "ORION",
+      "confidence": "exact",
+      "developers": [
+        "Low Orbit Games"
+      ],
+      "publishers": [
+        "Low Orbit Games"
+      ],
+      "releaseRaw": "21 Dec, 2026",
+      "releaseDate": "2026-12-21",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "14,49€",
+        "cents": 1449,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": true
+      },
+      "genreIds": [
+        23,
+        2,
+        70
+      ],
+      "featureIds": [
+        2,
+        1,
+        49,
+        36,
+        47,
+        64,
+        68,
+        78,
+        76,
+        80,
+        74,
+        79,
+        69,
+        23,
+        62
+      ],
+      "earlyAccess": true,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-24"
     }
   },
   "osta": {
@@ -31155,6 +31677,54 @@
         }
       },
       "fetchedAt": "2026-08-23"
+    }
+  },
+  "song-of-ashes": {
+    "slug": "song-of-ashes",
+    "name": "Song of Ashes",
+    "steam": {
+      "appId": 5522040,
+      "steamName": "Song of Ashes",
+      "confidence": "exact",
+      "developers": [
+        "鉅墨遊戲JUMO GAMES"
+      ],
+      "publishers": [
+        "鉅墨遊戲JUMO GAMES"
+      ],
+      "releaseRaw": "21 Dec, 2026",
+      "releaseDate": "2026-12-21",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "9,69€",
+        "cents": 969,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        1,
+        25,
+        23,
+        3,
+        28,
+        2,
+        70
+      ],
+      "featureIds": [
+        2,
+        22,
+        30,
+        62
+      ],
+      "earlyAccess": true,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-24"
     }
   },
   "songs-of-glimmerwick": {
@@ -38622,6 +39192,49 @@
         }
       },
       "fetchedAt": "2026-08-23"
+    }
+  },
+  "war-room-tactical-sandbox": {
+    "slug": "war-room-tactical-sandbox",
+    "name": "War Room: Tactical Sandbox",
+    "steam": {
+      "appId": 4542210,
+      "steamName": "War Room: Tactical Sandbox",
+      "confidence": "exact",
+      "developers": [
+        "Lado B Studios"
+      ],
+      "publishers": [
+        "Lado B da História"
+      ],
+      "releaseRaw": "21 Dec, 2026",
+      "releaseDate": "2026-12-21",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "9,75€",
+        "cents": 975,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        23,
+        28,
+        2
+      ],
+      "featureIds": [
+        2,
+        17,
+        62
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-24"
     }
   },
   "wardogs": {
