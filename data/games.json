@@ -22876,6 +22876,70 @@
       "fetchedAt": "2026-12-02"
     }
   },
+  "minigame-madness": {
+    "slug": "minigame-madness",
+    "name": "Minigame Madness",
+    "steam": {
+      "appId": 1408080,
+      "steamName": "Minigame Madness",
+      "confidence": "exact",
+      "developers": [
+        "Chaotic Entertainment"
+      ],
+      "publishers": [
+        "Chaotic Entertainment"
+      ],
+      "releaseRaw": "25 Dec, 2026",
+      "releaseDate": "2026-12-25",
+      "comingSoon": false,
+      "price": {
+        "isFree": false,
+        "formatted": "9,99€",
+        "cents": 999,
+        "currency": "EUR"
+      },
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genreIds": [
+        1,
+        4,
+        23,
+        29,
+        28,
+        18,
+        2
+      ],
+      "featureIds": [
+        2,
+        1,
+        20,
+        49,
+        36,
+        47,
+        9,
+        38,
+        48,
+        22,
+        30,
+        35,
+        64,
+        67,
+        68,
+        79,
+        69,
+        18,
+        23,
+        15
+      ],
+      "earlyAccess": false,
+      "metacritic": null,
+      "reviews": null,
+      "fetchedAt": "2026-12-26"
+    }
+  },
   "ministry-of-truth-false-memory": {
     "slug": "ministry-of-truth-false-memory",
     "name": "Ministry of Truth: False Memory",
